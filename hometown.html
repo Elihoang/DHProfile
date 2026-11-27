@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quê quán Gia Lai | Lê Hữu Duy Hoàng</title>
+  <meta name="description" content="Giới thiệu quê hương Gia Lai — Phố núi Pleiku, Tây Nguyên của Lê Hữu Duy Hoàng" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-dots" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span class="mono">Elihoang</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Trang chủ</a>
+        <a href="about.html">Về tôi</a>
+        <a href="hometown.html" class="nav-active">Quê quán</a>
+        <a href="index.html#projects">Dự án</a>
+        <a href="cv.html">Hồ sơ CV</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Đổi giao diện" title="Đổi giao diện Sáng/Tối">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="about.html" class="btn btn-outline btn-sm">Về tôi</a>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 12h18M3 6h18M3 18h18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container about-page">
+    <div class="detail-breadcrumb mono">
+      <a href="index.html">Trang chủ</a> <span>/</span> <span>Quê quán · Gia Lai</span>
+    </div>
+
+    <!-- Hero Quê quán -->
+    <section class="hometown-hero card">
+      <div class="hometown-hero-text">
+        <span class="section-eyebrow mono">Tây Nguyên · Việt Nam</span>
+        <h1 class="about-page-title">Gia Lai — Phố núi đại ngàn</h1>
+        <p class="about-lead">
+          Mình lớn lên tại <strong>Gia Lai</strong> — vùng đất cao nguyên đầy nắng gió, nổi tiếng với những đồi thông xanh ngát, hồ nước trong veo và hương cà phê đậm đà mỗi sớm mai.
+        </p>
+        <p class="about-lead">
+          Chính sự phóng khoáng, chân thành và bền bỉ của con người Tây Nguyên đã rèn cho mình tính cách <strong>hoạt bát, thẳng thắn, uy tín</strong> và tinh thần không ngại thử thách khi bước vào Sài Gòn học tập và làm việc.
+        </p>
+        <div class="hometown-chips mono">
+          <span class="badge">Độ cao ~700–800m</span>
+          <span class="badge">Khí hậu mát mẻ</span>
+          <span class="badge">Thủ phủ: TP. Pleiku</span>
+          <span class="badge">Văn hóa Cồng chiêng</span>
+        </div>
+      </div>
+      <div class="hometown-hero-img-wrap">
+        <img src="assets/gialai-bienho.jpg" alt="Biển Hồ T'Nưng — Gia Lai" class="hometown-hero-img" />
+      </div>
+    </section>
+
+    <!-- Danh thắng & Bản sắc Gia Lai -->
+    <section class="about-section">
+      <div class="section-head">
+        <span class="section-eyebrow mono">Điểm đến &amp; Bản sắc</span>
+        <h2 class="section-title">Những nét đẹp của Gia Lai</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="card gallery-card">
+          <img src="assets/gialai-bienho.jpg" alt="Biển Hồ T'Nưng Pleiku" class="gallery-img" />
+          <div class="gallery-cap">
+            <strong>Biển Hồ (Hồ T'Nưng)</strong>
+            <span>Được ví như "Đôi mắt Pleiku", hồ nước ngọt tự nhiên hình thành từ miệng núi lửa cổ, quanh năm xanh biếc giữa rừng thông.</span>
+          </div>
+        </article>
+
+        <article class="card gallery-card">
+          <img src="assets/gialai-chudangya.jpg" alt="Núi lửa Chư Đăng Ya" class="gallery-img" />
+          <div class="gallery-cap">
+            <strong>Núi lửa Chư Đăng Ya</strong>
+            <span>Ngọn núi lửa đã tắt hàng triệu năm, nổi bật với sắc xanh của nương rẫy và mùa hoa dã quỳ vàng rực mỗi độ cuối năm.</span>
+          </div>
+        </article>
+
+        <article class="card gallery-card">
+          <img src="assets/about-creative.jpg" alt="Ẩm thực và Cà phê Gia Lai" class="gallery-img" />
+          <div class="gallery-cap">
+            <strong>Cà phê &amp; Ẩm thực Phố núi</strong>
+            <span>Đặc sản phở khô Gia Lai (phở hai tô), bún mắm cua, gà nướng cơm lam và hương vị cà phê Robusta Tây Nguyên đậm đà.</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="about-bottom-cta">
+      <a href="about.html" class="btn btn-primary">Xem trang Về tôi →</a>
+      <a href="index.html" class="btn btn-outline">Quay lại Trang chủ</a>
+    </div>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="footer-year"></span> <strong>Lê Hữu Duy Hoàng</strong> · Từ Gia Lai đến TP. Hồ Chí Minh</p>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const saved = localStorage.getItem('profile-theme');
+      root.setAttribute('data-theme', saved === 'dark' ? 'dark' : 'light');
+      document.getElementById('theme-toggle').addEventListener('click', () => {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        localStorage.setItem('profile-theme', next);
+      });
+      const btn = document.getElementById('mobile-menu-btn');
+      const nav = document.getElementById('nav-links');
+      btn.addEventListener('click', () => nav.classList.toggle('open'));
+      document.getElementById('footer-year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>

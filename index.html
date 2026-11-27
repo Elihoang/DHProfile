@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lê Hữu Duy Hoàng | .NET Backend Developer</title>
+  <meta name="description" content="Portfolio của Lê Hữu Duy Hoàng (Elihoang) — Thực tập sinh Lập trình Backend .NET" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Nền chấm bi nhẹ (không dùng gradient) -->
+  <div class="bg-dots" aria-hidden="true"></div>
+
+  <!-- Thanh điều hướng -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span class="mono" id="nav-handle">Elihoang</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="about.html">Về tôi</a>
+        <a href="hometown.html">Quê quán</a>
+        <a href="#stack">Kỹ năng</a>
+        <a href="#projects">Dự án</a>
+        <a href="cv.html">Hồ sơ CV</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Đổi giao diện" title="Đổi giao diện Sáng/Tối">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="https://github.com/Elihoang" id="nav-resume-btn" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+          GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17L17 7M7 7h10v10"></path>
+          </svg>
+        </a>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 12h18M3 6h18M3 18h18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container" id="hero">
+      <div class="hero-content">
+        <div class="status-badge" id="hero-status">
+          <span class="status-dot"></span>
+          <span id="status-text">Sẵn sàng Thực tập Backend (.NET) · TP.HCM</span>
+        </div>
+
+        <h1 class="hero-name" id="hero-name">Lê Hữu Duy Hoàng</h1>
+        <p class="hero-role" id="hero-role">Thực tập sinh Lập trình Backend (.NET)</p>
+        <p class="hero-bio" id="hero-bio"></p>
+
+        <div class="hero-meta-row" id="hero-meta"></div>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            Khám phá Dự án
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-outline">Liên hệ ngay</a>
+          <div class="hero-socials" id="hero-socials"></div>
+        </div>
+      </div>
+
+      <!-- Khung bên phải: Mini Profile Strip + Terminal tương tác (ẩn scrollbar) -->
+      <div class="hero-right">
+        <div class="mini-profile-bar card">
+          <img
+            id="hero-avatar"
+            class="mini-avatar"
+            src="assets/avatar.jpg"
+            alt="Ảnh đại diện Lê Hữu Duy Hoàng"
+          />
+          <div class="mini-profile-text">
+            <div class="mini-profile-name">Lê Hữu Duy Hoàng <span class="mono mini-handle">@Elihoang</span></div>
+            <div class="mini-profile-sub">Kỹ thuật Phần mềm · HUTECH · GPA 3.63/4.0</div>
+          </div>
+        </div>
+
+        <div class="terminal-card" aria-label="Terminal tương tác">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="terminal-title mono">bash — elihoang-cli</span>
+          </div>
+          <div class="terminal-body mono" id="terminal-output">
+            <div class="term-line">
+              <span class="term-prompt">$</span> whoami
+            </div>
+            <div class="term-resp" id="term-whoami"></div>
+            <div class="term-line">
+              <span class="term-prompt">$</span> cat thong_tin.json
+            </div>
+            <pre class="term-json" id="term-json"></pre>
+            <div class="term-hint">Gõ <span class="term-accent">help</span> để thử: about, skills, projects, interests, certs, contact, clear</div>
+          </div>
+          <form class="terminal-input-row mono" id="terminal-form">
+            <span class="term-prompt">$</span>
+            <input
+              type="text"
+              id="terminal-input"
+              placeholder="nhập 'help'..."
+              autocomplete="off"
+              spellcheck="false"
+              aria-label="Nhập lệnh terminal"
+            />
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Giới thiệu, Thống kê & Sở thích -->
+    <section class="section container reveal" id="about">
+      <div class="section-head-row">
+        <div class="section-head">
+          <span class="section-eyebrow mono">01 / Giới thiệu</span>
+          <h2 class="section-title">Về bản thân &amp; Sở thích</h2>
+        </div>
+        <a href="about.html" class="btn btn-outline btn-sm">Giới thiệu chi tiết &amp; Ảnh →</a>
+      </div>
+
+      <div class="bento-about">
+        <div class="card about-main" id="about-paragraphs"></div>
+        <div class="bento-stats" id="about-stats"></div>
+      </div>
+
+      <!-- Khối Sở thích riêng biệt -->
+      <div class="card interests-card" id="interests-card">
+        <div class="interests-head">
+          <span class="interests-title mono">Sở thích cá nhân</span>
+          <span class="interests-sub">Những điều mình yêu thích ngoài giờ code</span>
+        </div>
+        <div class="interests-list" id="interests-list"></div>
+      </div>
+    </section>
+
+    <!-- Kỹ năng chuyên môn -->
+    <section class="section container reveal" id="stack">
+      <div class="section-head">
+        <span class="section-eyebrow mono">02 / Kỹ năng</span>
+        <h2 class="section-title">Công nghệ &amp; Năng lực chuyên môn</h2>
+      </div>
+
+      <div class="stack-grid" id="stack-grid"></div>
+    </section>
+
+    <!-- Dự án tiêu biểu -->
+    <section class="section container reveal" id="projects">
+      <div class="section-head-row">
+        <div class="section-head">
+          <span class="section-eyebrow mono">03 / Dự án</span>
+          <h2 class="section-title">Dự án tiêu biểu</h2>
+        </div>
+        <div class="project-filters" id="project-filters"></div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- Học vấn, Chứng chỉ & Thành tích -->
+    <section class="section container reveal" id="experience">
+      <div class="section-head-row">
+        <div class="section-head">
+          <span class="section-eyebrow mono">04 / Học vấn &amp; Chứng chỉ</span>
+          <h2 class="section-title">Học vấn, Chứng chỉ &amp; Giải thưởng</h2>
+        </div>
+        <a href="about.html#certificates" class="btn btn-outline btn-sm">Xem 18 Giấy chứng nhận HUTECH →</a>
+      </div>
+
+      <div class="credentials-grid" id="experience-timeline"></div>
+    </section>
+
+    <!-- Liên hệ Banner (Màu đơn sắc, không gradient) -->
+    <section class="section container reveal contact-section" id="contact">
+      <div class="contact-banner">
+        <div class="contact-banner-content">
+          <span class="contact-eyebrow mono">05 / Kết nối</span>
+          <h2 class="contact-title">Sẵn sàng đồng hành cùng đội ngũ của bạn</h2>
+          <p class="contact-desc" id="contact-desc">
+            Mình đang tìm kiếm cơ hội Thực tập sinh Backend (.NET) tại TP. Hồ Chí Minh để đóng góp và phát triển kỹ năng thực chiến.
+          </p>
+
+          <div class="contact-actions">
+            <a href="#" id="contact-email-link" class="btn btn-white">
+              Gửi Email ngay
+            </a>
+            <button id="copy-email-btn" class="btn btn-glass mono" type="button">
+              <span id="copy-email-text">duyhoanggl98@gmail.com</span>
+            </button>
+          </div>
+        </div>
+        <div class="contact-socials" id="contact-socials"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>
+      © <span id="footer-year"></span> <strong id="footer-name">Lê Hữu Duy Hoàng</strong> · Portfolio Trắng &amp; Xanh lá
+    </p>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

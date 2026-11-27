@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hồ sơ CV | Lê Hữu Duy Hoàng</title>
+  <meta name="description" content="CV trực tuyến của Lê Hữu Duy Hoàng — Thực tập sinh Lập trình Backend (.NET)" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-dots no-print" aria-hidden="true"></div>
+
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span class="mono">Elihoang</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Trang chủ</a>
+        <a href="about.html">Về tôi</a>
+        <a href="hometown.html">Quê quán</a>
+        <a href="index.html#projects">Dự án</a>
+        <a href="cv.html" class="nav-active">Hồ sơ CV</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button onclick="window.print()" class="btn btn-primary btn-sm" type="button">
+          In / Lưu PDF
+        </button>
+        <button id="theme-toggle" class="icon-btn" aria-label="Đổi giao diện" title="Đổi giao diện Sáng/Tối">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 12h18M3 6h18M3 18h18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container cv-wrapper">
+    <article class="card cv-sheet">
+      <!-- CV Header -->
+      <header class="cv-header">
+        <img src="assets/cv-photo-0.png" alt="Lê Hữu Duy Hoàng" class="cv-avatar" />
+        <div class="cv-header-info">
+          <h1 class="cv-name">LÊ HỮU DUY HOÀNG</h1>
+          <div class="cv-role mono">THỰC TẬP SINH LẬP TRÌNH BACKEND (.NET)</div>
+          <div class="cv-contact-grid">
+            <span><strong>Ngày sinh:</strong> 14/02/2004 (Nam)</span>
+            <span><strong>SĐT:</strong> 0866872591</span>
+            <span><strong>Email:</strong> duyhoanggl98@gmail.com</span>
+            <span><strong>Địa chỉ:</strong> Thủ Đức, TP. Hồ Chí Minh</span>
+            <span><strong>GitHub:</strong> <a href="https://github.com/Elihoang" target="_blank" rel="noopener noreferrer">github.com/Elihoang</a></span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Mục tiêu nghề nghiệp -->
+      <section class="cv-block">
+        <h2 class="cv-block-title">MỤC TIÊU NGHỀ NGHIỆP</h2>
+        <p>
+          Là sinh viên năm cuối ngành Công nghệ Thông tin chuyên ngành Kỹ thuật Phần mềm, mình có nền tảng vững chắc về C#, công nghệ .NET, ASP.NET Core, WPF, Entity Framework, Blazor và SQL. Đam mê xây dựng các hệ thống backend ổn định và áp dụng nguyên lý OOP để tạo ra giải pháp hiệu quả, dễ mở rộng. Không ngừng trau dồi chuyên môn để trở thành Lập trình viên .NET Backend chuyên nghiệp.
+        </p>
+      </section>
+
+      <!-- Học vấn & Chứng chỉ -->
+      <section class="cv-block">
+        <h2 class="cv-block-title">HỌC VẤN &amp; CHỨNG CHỈ</h2>
+        <div class="cv-row">
+          <div class="cv-period mono">2022 — 2026</div>
+          <div>
+            <strong>Đại học Công nghệ TP.HCM (HUTECH)</strong> — Chuyên ngành Kỹ thuật Phần mềm<br />
+            <span>GPA: <strong>3.63 / 4.0</strong></span>
+          </div>
+        </div>
+        <div class="cv-row" style="margin-top:10px;">
+          <div class="cv-period mono">Chứng chỉ</div>
+          <div>
+            Chứng chỉ Kỹ năng làm việc nhóm · Chứng chỉ Tiếng Anh trình độ B1
+          </div>
+        </div>
+      </section>
+
+      <!-- Kỹ năng -->
+      <section class="cv-block">
+        <h2 class="cv-block-title">KỸ NĂNG CHUYÊN MÔN</h2>
+        <ul class="cv-list">
+          <li><strong>Backend:</strong> C#, ASP.NET Core, Entity Framework Core</li>
+          <li><strong>Frontend:</strong> WPF, Blazor, React, TailwindCSS</li>
+          <li><strong>Cơ sở dữ liệu:</strong> PostgreSQL, SQL Server, NoSQL (MongoDB)</li>
+          <li><strong>Kiến trúc &amp; Công nghệ:</strong> OOP, Layer Architecture, Clean Architecture, RESTful API, Redis, Serilog</li>
+          <li><strong>Công cụ &amp; Khác:</strong> GitHub, Postman, S3 Base, AI tools</li>
+          <li><strong>Kỹ năng mềm:</strong> Tư duy phân tích và giải quyết vấn đề, làm việc nhóm, giao tiếp rõ ràng, thích nghi công nghệ mới</li>
+        </ul>
+      </section>
+
+      <!-- Dự án -->
+      <section class="cv-block">
+        <h2 class="cv-block-title">DỰ ÁN TIÊU BIỂU</h2>
+        <div class="cv-proj">
+          <div class="cv-proj-head">
+            <strong>AgriLink — Hệ thống Quản lý Nông trại Thông minh</strong>
+            <span class="mono">01/2026 — 03/2026 · Cá nhân</span>
+          </div>
+          <p>Nền tảng quản lý nông nghiệp xây dựng bằng ASP.NET Core (Clean Architecture), 24+ RESTful APIs, JWT + BCrypt, Redis Cache-Aside, MoMo, Weather API, Cloudinary.</p>
+        </div>
+        <div class="cv-proj">
+          <div class="cv-proj-head">
+            <strong>Website Ngân hàng Đề thi (Question Bank)</strong>
+            <span class="mono">07/2025 — 01/2026 · Nhóm 3 người</span>
+          </div>
+          <p>Hệ thống quản lý ngân hàng đề thi đại học theo Layered Architecture, CRUD APIs, JWT, nhập/xuất Excel/Word/PDF, mã hóa tệp .ezp, xử lý LaTeX &amp; Blazor UI.</p>
+        </div>
+        <div class="cv-proj">
+          <div class="cv-proj-head">
+            <strong>Dự án GitHub khác</strong>
+            <span class="mono">Elihoang / Nhóm</span>
+          </div>
+          <p>UI Cinema (Flutter/Dart) · Website Course H3 (React, Vite, MUI, TailwindCSS, SignalR) · TuViDH.</p>
+        </div>
+      </section>
+
+      <!-- Giải thưởng & Sở thích -->
+      <section class="cv-block">
+        <h2 class="cv-block-title">GIẢI THƯỞNG &amp; SỞ THÍCH</h2>
+        <ul class="cv-list">
+          <li><strong>06/2024:</strong> Giải Nhất — <em>My First Website</em> (HUTECH)</li>
+          <li><strong>Tài năng:</strong> Giải Nhì — <em>Tài năng Nổi bật</em> · Tham gia hoạt động Hội họa &amp; Mỹ thuật</li>
+          <li><strong>2023 – 2026:</strong> Sinh viên Tiêu biểu (HUTECH)</li>
+          <li><strong>2023, 2024:</strong> Tham gia cuộc thi Toán IQ &amp; HD Bank Competition (AWS) tại HUTECH</li>
+          <li><strong>Sở thích:</strong> Đọc sách, viết truyện ngắn, vẽ tranh, âm nhạc, thể thao và khám phá công nghệ mới.</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer container no-print">
+    <p>© <span id="footer-year"></span> <strong>Lê Hữu Duy Hoàng</strong> · Portfolio Trắng &amp; Xanh lá</p>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const saved = localStorage.getItem('profile-theme');
+      root.setAttribute('data-theme', saved === 'dark' ? 'dark' : 'light');
+      document.getElementById('theme-toggle').addEventListener('click', () => {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        localStorage.setItem('profile-theme', next);
+      });
+      const btn = document.getElementById('mobile-menu-btn');
+      const nav = document.getElementById('nav-links');
+      btn.addEventListener('click', () => nav.classList.toggle('open'));
+      document.getElementById('footer-year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giới thiệu chi tiết | Lê Hữu Duy Hoàng</title>
+  <meta name="description" content="Trang giới thiệu chi tiết về Lê Hữu Duy Hoàng (Elihoang) — Sinh viên Kỹ thuật Phần mềm HUTECH, định hướng .NET Backend Developer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-dots" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span class="mono">Elihoang</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Trang chủ</a>
+        <a href="about.html" class="nav-active">Về tôi</a>
+        <a href="hometown.html">Quê quán</a>
+        <a href="index.html#projects">Dự án</a>
+        <a href="cv.html">Hồ sơ CV</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Đổi giao diện" title="Đổi giao diện Sáng/Tối">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="cv.html" class="btn btn-primary btn-sm">Xem CV</a>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 12h18M3 6h18M3 18h18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container about-page">
+    <!-- Breadcrumb -->
+    <div class="detail-breadcrumb mono">
+      <a href="index.html">Trang chủ</a> <span>/</span> <span>Giới thiệu chi tiết</span>
+    </div>
+
+    <!-- Intro Hero với ảnh chân dung lớn -->
+    <section class="about-hero-grid">
+      <div class="card about-photo-card">
+        <img src="assets/cv-photo-0.png" alt="Chân dung Lê Hữu Duy Hoàng" class="about-portrait" />
+        <div class="about-photo-caption">
+          <div class="about-photo-name">Lê Hữu Duy Hoàng</div>
+          <div class="about-photo-role mono">@Elihoang · .NET Backend Intern</div>
+          <div class="about-socials-row" id="about-socials" aria-label="Mạng xã hội"></div>
+        </div>
+      </div>
+
+      <div class="card about-bio-card">
+        <span class="section-eyebrow mono">Hồ sơ cá nhân</span>
+        <h1 class="about-page-title">Xin chào, mình là Duy Hoàng</h1>
+        <p class="about-lead">
+          Chào bạn, mình là Duy Hoàng — sinh viên năm cuối Kỹ thuật Phần mềm tại HUTECH (khóa 2022–2026, GPA <strong>3.63/4.0</strong>). Xuất thân từ phố núi Gia Lai, mình là người <strong>hoạt bát, năng nổ</strong>, thích kết nối và luôn giữ tinh thần tích cực trong mọi tập thể.
+        </p>
+        <p class="about-lead">
+          Trong công việc lẫn cuộc sống, mình luôn đề cao sự <strong>uy tín và chính trực</strong>: đã hứa là làm, làm việc có trách nhiệm và sẵn sàng đồng hành cùng mọi người. Song song đó, mình theo đuổi con đường <strong>.NET Backend Developer</strong> với niềm đam mê xây dựng những hệ thống ổn định, gọn gàng và có giá trị thực tế.
+        </p>
+
+        <div class="personal-info-grid">
+          <div class="info-item">
+            <span class="info-label mono">Ngày sinh</span>
+            <span class="info-val">14 / 02 / 2004</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label mono">Giới tính</span>
+            <span class="info-val">Nam</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label mono">Điện thoại</span>
+            <span class="info-val">0866 872 591</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label mono">Email</span>
+            <span class="info-val">duyhoanggl98@gmail.com</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label mono">Khu vực</span>
+            <span class="info-val">Thủ Đức, TP. Hồ Chí Minh</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label mono">GitHub</span>
+            <span class="info-val"><a href="https://github.com/Elihoang" target="_blank" rel="noopener noreferrer" class="detail-repo-link">github.com/Elihoang</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bộ sưu tập ảnh & Góc sống -->
+    <section class="about-section">
+      <div class="section-head">
+        <span class="section-eyebrow mono">Hình ảnh &amp; Góc cá nhân</span>
+        <h2 class="section-title">Không gian học tập &amp; Đam mê</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="card gallery-card">
+          <img src="assets/about-workspace.jpg" alt="Góc làm việc lập trình Backend" class="gallery-img" />
+          <figcaption class="gallery-cap">
+            <strong>Góc lập trình &amp; Nghiên cứu</strong>
+            <span>Nơi mình viết C#, ASP.NET Core và thiết kế API</span>
+          </figcaption>
+        </figure>
+        <figure class="card gallery-card">
+          <img src="assets/about-creative.jpg" alt="Sở thích đọc sách, viết truyện, vẽ và âm nhạc" class="gallery-img" />
+          <figcaption class="gallery-cap">
+            <strong>Sáng tạo ngoài giờ code</strong>
+            <span>Đọc sách, viết truyện ngắn, vẽ tranh &amp; âm nhạc</span>
+          </figcaption>
+        </figure>
+        <figure class="card gallery-card">
+          <img src="assets/event-hutech.jpg" alt="Các cuộc thi và sự kiện tại HUTECH" class="gallery-img" />
+          <figcaption class="gallery-cap">
+            <strong>Cuộc thi &amp; Sự kiện HUTECH</strong>
+            <span>My First Website, Toán IQ &amp; HD Bank (AWS)</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Sở thích & Chứng chỉ -->
+    <section class="about-section">
+      <div class="about-two-col">
+        <div class="card about-detail-box">
+          <span class="section-eyebrow mono">Sở thích</span>
+          <h3 class="detail-section-title">Những điều mình yêu thích</h3>
+          <ul class="detail-points">
+            <li><strong>Đọc sách &amp; Viết sáng tác:</strong> Đặc biệt yêu thích đọc và viết truyện ngắn.</li>
+            <li><strong>Vẽ tranh &amp; Âm nhạc:</strong> Giúp mình thư giãn và giữ sự cân bằng sau những giờ code.</li>
+            <li><strong>Thể thao:</strong> Rèn luyện sức khỏe và tinh thần đồng đội.</li>
+            <li><strong>Khám phá công nghệ mới:</strong> Tìm hiểu kiến trúc hệ thống, AI tools và các xu hướng phần mềm.</li>
+          </ul>
+        </div>
+
+        <div class="card about-detail-box">
+          <span class="section-eyebrow mono">Chứng chỉ &amp; Thành tích</span>
+          <h3 class="detail-section-title">Cột mốc đáng nhớ</h3>
+          <ul class="detail-points">
+            <li><strong>Chứng chỉ:</strong> Kỹ năng làm việc nhóm &amp; Tiếng Anh trình độ B1.</li>
+            <li><strong>06/2024:</strong> Giải Nhất cuộc thi <em>My First Website</em> (HUTECH).</li>
+            <li><strong>2023 – 2026:</strong> Danh hiệu Sinh viên Tiêu biểu tại HUTECH.</li>
+            <li><strong>2023 – 2024:</strong> Tham gia cuộc thi Toán IQ &amp; HD Bank Competition (AWS).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Một số sự kiện đã tham gia (Slider kéo qua lại + Pagination) -->
+    <section class="about-section">
+      <div class="section-head-row">
+        <div class="section-head">
+          <span class="section-eyebrow mono">Hoạt động ngoại khóa</span>
+          <h2 class="section-title">Một số sự kiện &amp; Cuộc thi đã tham gia</h2>
+        </div>
+        <div class="carousel-controls">
+          <button id="events-prev" class="icon-btn" type="button" aria-label="Sự kiện trước" title="Trước">←</button>
+          <button id="events-next" class="icon-btn" type="button" aria-label="Sự kiện tiếp theo" title="Tiếp">→</button>
+        </div>
+      </div>
+
+      <div class="events-track" id="events-track">
+        <article class="card event-card">
+          <span class="cred-period mono">06 / 2024 · Giải Nhất</span>
+          <h3 class="cred-role">My First Website</h3>
+          <div class="cred-company">Đại học Công nghệ TP.HCM (HUTECH)</div>
+          <p class="event-desc">Cuộc thi thiết kế và xây dựng website dành cho sinh viên CNTT tại HUTECH; đạt Giải Nhất chung cuộc.</p>
+        </article>
+
+        <article class="card event-card">
+          <span class="cred-period mono">2023 · 2024</span>
+          <h3 class="cred-role">HD Bank Competition (AWS)</h3>
+          <div class="cred-company">HUTECH &amp; HDBank</div>
+          <p class="event-desc">Tham gia sân chơi công nghệ kết hợp cùng HDBank và nền tảng điện toán đám mây AWS.</p>
+        </article>
+
+        <article class="card event-card">
+          <span class="cred-period mono">2023 · 2024</span>
+          <h3 class="cred-role">IQ Math Competition</h3>
+          <div class="cred-company">Đại học Công nghệ TP.HCM (HUTECH)</div>
+          <p class="event-desc">Tham gia cuộc thi Toán tư duy &amp; logic IQ cấp trường nhằm rèn luyện tư duy giải quyết vấn đề.</p>
+        </article>
+
+        <article class="card event-card">
+          <span class="cred-period mono">2023 — 2026</span>
+          <h3 class="cred-role">Sinh viên Tiêu biểu HUTECH</h3>
+          <div class="cred-company">Đại học Công nghệ TP.HCM (HUTECH)</div>
+          <p class="event-desc">Được vinh danh Sinh viên Tiêu biểu liên tiếp các năm 2023, 2024, 2025 và 2026.</p>
+        </article>
+
+        <article class="card event-card">
+          <span class="cred-period mono">Thành tích · Giải Nhì</span>
+          <h3 class="cred-role">Tài năng Nổi bật</h3>
+          <div class="cred-company">Hoạt động Phong trào &amp; Tài năng</div>
+          <p class="event-desc">Đạt Giải Nhì cuộc thi Tài năng Nổi bật, thể hiện năng khiếu cá nhân và sự tự tin trên sân khấu.</p>
+        </article>
+
+        <article class="card event-card">
+          <span class="cred-period mono">Hoạt động Nghệ thuật</span>
+          <h3 class="cred-role">Hội họa &amp; Mỹ thuật</h3>
+          <div class="cred-company">Cuộc thi &amp; Câu lạc bộ Mỹ thuật</div>
+          <p class="event-desc">Tham gia các cuộc thi và hoạt động hội họa, mỹ thuật — nuôi dưỡng tư duy thẩm mỹ và sáng tạo.</p>
+        </article>
+      </div>
+      <div class="carousel-dots" id="events-dots" aria-label="Phân trang sự kiện"></div>
+    </section>
+
+    <!-- Bộ sưu tập 18 Giấy chứng nhận HUTECH (Ẩn mặc định, bấm "Xem chứng nhận" mới hiện) -->
+    <section class="about-section" id="certificates">
+      <div class="section-head-row">
+        <div class="section-head">
+          <span class="section-eyebrow mono">MSSV: 2280601033 · HUTECH Check-in</span>
+          <h2 class="section-title">Giấy chứng nhận đã đạt (<span id="certs-count">18</span>)</h2>
+        </div>
+        <button id="toggle-certs-btn" class="btn btn-primary btn-sm" type="button" aria-expanded="false">
+          Xem chứng nhận (18)
+        </button>
+      </div>
+
+      <div class="certs-collapsible" id="certs-collapsible" hidden>
+        <div class="carousel-shell">
+          <button id="certs-prev" class="carousel-arrow carousel-arrow-prev" type="button" aria-label="Chứng nhận trước" title="Trước">←</button>
+          <div class="events-track" id="certs-track"></div>
+          <button id="certs-next" class="carousel-arrow carousel-arrow-next" type="button" aria-label="Chứng nhận tiếp theo" title="Tiếp">→</button>
+        </div>
+        <div class="carousel-dots" id="certs-dots" aria-label="Phân trang giấy chứng nhận"></div>
+      </div>
+    </section>
+
+    <!-- Lightbox phóng to giấy chứng nhận -->
+    <div class="cert-modal" id="cert-modal" aria-hidden="true">
+      <div class="cert-modal-box">
+        <button class="cert-modal-close icon-btn" id="cert-modal-close" type="button" aria-label="Đóng">✕</button>
+        <img id="cert-modal-img" src="" alt="Giấy chứng nhận HUTECH" />
+        <div class="cert-modal-cap" id="cert-modal-cap"></div>
+      </div>
+    </div>
+
+    <div class="about-bottom-cta">
+      <a href="index.html#projects" class="btn btn-primary">Xem các dự án của mình →</a>
+      <a href="cv.html" class="btn btn-outline">Xem bản CV đầy đủ</a>
+    </div>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="footer-year"></span> <strong>Lê Hữu Duy Hoàng</strong> · Portfolio Trắng &amp; Xanh lá</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script>
+    (function () {
+      const SOCIAL_ICONS = {
+        github:
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>',
+        facebook:
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>',
+        instagram:
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>',
+        tiktok:
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>',
+        linkedin:
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>',
+        mail:
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>',
+      };
+      const socialsEl = document.getElementById('about-socials');
+      if (socialsEl && typeof PROFILE_DATA !== 'undefined') {
+        socialsEl.innerHTML = PROFILE_DATA.socials
+          .map(
+            (s) =>
+              `<a class="social-link" href="${s.url}" target="_blank" rel="noopener noreferrer" aria-label="${s.name}" title="${s.name}">${SOCIAL_ICONS[s.icon] || ''}</a>`
+          )
+          .join('');
+      }
+      const root = document.documentElement;
+      const saved = localStorage.getItem('profile-theme');
+      root.setAttribute('data-theme', saved === 'dark' ? 'dark' : 'light');
+      document.getElementById('theme-toggle').addEventListener('click', () => {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        localStorage.setItem('profile-theme', next);
+      });
+      const btn = document.getElementById('mobile-menu-btn');
+      const nav = document.getElementById('nav-links');
+      btn.addEventListener('click', () => nav.classList.toggle('open'));
+      document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+      // Helper dùng chung cho cả slider Sự kiện và slider 18 Giấy chứng nhận
+      function initCarousel(trackId, dotsId, prevId, nextId) {
+        const track = document.getElementById(trackId);
+        const dotsWrap = document.getElementById(dotsId);
+        const prevBtn = document.getElementById(prevId);
+        const nextBtn = document.getElementById(nextId);
+        if (!track || !dotsWrap) return;
+
+        const cards = Array.from(track.children);
+        const getPerView = () => (window.innerWidth <= 640 ? 1 : window.innerWidth <= 960 ? 2 : 3);
+
+        const renderDots = () => {
+          const pages = Math.max(1, Math.ceil(cards.length / getPerView()));
+          dotsWrap.innerHTML = Array.from({ length: pages }, (_, i) =>
+            `<button class="carousel-dot ${i === 0 ? 'active' : ''}" type="button" data-page="${i}" aria-label="Trang ${i + 1}"></button>`
+          ).join('');
+          dotsWrap.querySelectorAll('.carousel-dot').forEach((dot) => {
+            dot.addEventListener('click', () => {
+              track.scrollTo({ left: Number(dot.dataset.page) * track.clientWidth, behavior: 'smooth' });
+            });
+          });
+        };
+
+        const syncDots = () => {
+          const dots = dotsWrap.querySelectorAll('.carousel-dot');
+          if (!dots.length) return;
+          const idx = Math.min(dots.length - 1, Math.round(track.scrollLeft / Math.max(1, track.clientWidth)));
+          dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+        };
+
+        prevBtn?.addEventListener('click', () => track.scrollBy({ left: -track.clientWidth * 0.85, behavior: 'smooth' }));
+        nextBtn?.addEventListener('click', () => track.scrollBy({ left: track.clientWidth * 0.85, behavior: 'smooth' }));
+        track.addEventListener('scroll', syncDots, { passive: true });
+        window.addEventListener('resize', () => { renderDots(); syncDots(); });
+        renderDots();
+        return { refresh: () => { renderDots(); syncDots(); } };
+      }
+
+      // Render 18 giấy chứng nhận HUTECH từ data.js (ẩn mặc định)
+      const certsTrack = document.getElementById('certs-track');
+      const certsWrap = document.getElementById('certs-collapsible');
+      const toggleCertsBtn = document.getElementById('toggle-certs-btn');
+      let certsCarousel = null;
+
+      if (certsTrack && typeof PROFILE_DATA !== 'undefined' && Array.isArray(PROFILE_DATA.hutechCertificates)) {
+        const certs = PROFILE_DATA.hutechCertificates;
+        document.getElementById('certs-count').textContent = certs.length;
+        certsTrack.innerHTML = certs
+          .map(
+            (c, idx) => `
+            <article class="card event-card cert-card" data-cert-idx="${idx}" tabindex="0" role="button" aria-label="Phóng to ${c.title}">
+              <img class="cert-thumb" src="${c.image}" alt="${c.title}" loading="lazy" />
+              <div class="cert-meta">
+                <span class="cred-period mono">${c.date} · ${c.organizer}</span>
+                <h3 class="cert-title">${c.title}</h3>
+              </div>
+            </article>`
+          )
+          .join('');
+
+        const modal = document.getElementById('cert-modal');
+        const modalImg = document.getElementById('cert-modal-img');
+        const modalCap = document.getElementById('cert-modal-cap');
+        const closeModal = () => modal.classList.remove('open');
+
+        certsTrack.addEventListener('click', (e) => {
+          const card = e.target.closest('.cert-card');
+          if (!card) return;
+          const item = certs[Number(card.dataset.certIdx)];
+          if (!item) return;
+          modalImg.src = item.image;
+          modalCap.textContent = `${item.title} (${item.date} — ${item.organizer})`;
+          modal.classList.add('open');
+        });
+        document.getElementById('cert-modal-close')?.addEventListener('click', closeModal);
+        modal?.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+        certsCarousel = initCarousel('certs-track', 'certs-dots', 'certs-prev', 'certs-next');
+
+        const setCertsOpen = (open) => {
+          if (!certsWrap || !toggleCertsBtn) return;
+          certsWrap.hidden = !open;
+          toggleCertsBtn.setAttribute('aria-expanded', String(open));
+          toggleCertsBtn.textContent = open ? 'Ẩn chứng nhận' : `Xem chứng nhận (${certs.length})`;
+          if (open) {
+            requestAnimationFrame(() => certsCarousel?.refresh());
+          }
+        };
+
+        toggleCertsBtn?.addEventListener('click', () => {
+          setCertsOpen(certsWrap.hidden);
+        });
+
+        // Nếu mở trực tiếp link #certificates từ trang chủ thì tự bung ra
+        if (window.location.hash === '#certificates') {
+          setCertsOpen(true);
+        }
+      }
+
+      initCarousel('events-track', 'events-dots', 'events-prev', 'events-next');
+    })();
+  </script>
+</body>
+</html>
